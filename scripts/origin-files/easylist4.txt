@@ -1,9 +1,9 @@
 [Adblock Plus 1.1]
-! Version: 202612252259
+! Version: 202612290147
 ! Title: EasyPrivacy
-! Last modified: 25 Dec 2026 22:59 UTC
+! Last modified: 29 Dec 2026 01:47 UTC
 ! Expires: 4 days (update frequency)
-! Commit: fc0343272b1b8d29e3a761879712e1fda3f7f356
+! Commit: c4318317915fd22daa5ed87ae621b0c3ace0168c
 ! *** easylist:template_header.txt ***
 ! 
 ! Please report any unblocked adverts or problems
@@ -3028,6 +3028,7 @@
 ://cmpworker.
 ://collect.*/pageview
 ://collector.*/event
+://cp.*/now.js
 ://data.*/v1/interact?
 ://data.*=L2cvY29sbGVjd
 ://datacollector.*/event
@@ -3256,6 +3257,7 @@ _WebVitalsReporter_
 .backblaze.com/e2t/$image
 .backcountry.com/o/$image
 .bahn.de/op/$image
+.baitoru.com/c/*.gif
 .benchurl.com/c/o?$image
 .bhphotovideo.com/mo/
 .birdsend.net/o/$image
@@ -3345,6 +3347,7 @@ _WebVitalsReporter_
 .nordvpn.com/q/$image
 .oculus.com/collect/
 .online.costco.com/t?$image
+.openbank.com//r/?id=$image
 .personaclick.com/track/$image
 .pledgebox.com/t/$image
 .pstmrk.it/open^
@@ -3391,6 +3394,7 @@ _WebVitalsReporter_
 .vzbv.de/-open2/$image
 .vzbv.de/-open3/$image
 .warehousefashion.com/warehouse/e/$image
+.webcas.net/mail/u/l?
 .webex.com/q/
 .wix.com/_api/ping/
 .zalando.com/images/probe.png
@@ -3425,6 +3429,7 @@ _WebVitalsReporter_
 /condor.slgnt.eu/optiext/optiextension.dll?$image
 /cp.gap.com/o/*$image
 /e.customeriomail.com/e/o/*$image
+/em.lycbiz.com/trk?$image
 /email-link.adtidy.org/open/*$image
 /email-pixel?
 /email.t.*/o/*$image
@@ -3440,6 +3445,7 @@ _WebVitalsReporter_
 /eventing.coursera.org/img/*
 /exmo.email/open.html
 /gate.amnesty-international.*/open.php?
+/gif.mb.softbank.jp/img.gif?cid=$image
 /github.com/notifications/beacon=$image
 /global-cdm.net:443/sap/public/cuan/*/pixel.gif
 /go.email.fly.io/e/o/*$image
@@ -3505,6 +3511,7 @@ _WebVitalsReporter_
 /pqt.email/o/*$image
 /prod-puc-all/*/open^$image
 /px/track?
+/r.rakuten.co.jp/*.gif$image
 /redir.inxmail-commerce.com/r/*$image
 /rover.ebay.com/roveropen/*
 /rw/beacon_
@@ -3533,11 +3540,13 @@ _WebVitalsReporter_
 /tracking.srv2.de/op/*$image
 /tracking/email.php
 /trcksp.
+/ums.jejuair.net/tms-msg-api/tracking?$image
 /us.list-manage.com^*?e=*&c2id=$image
 /us.list-manage.com^*?i=$image
 /use1-track.atlassian.com/*
 /wf/open?upn=$image
 /wizrocketmail.net/r?$image
+/x.com/scribe/ibis?
 /znsrc.com/c/*$image
 /znsrc.com/o/*$image
 ://2ip.*/member_photo/$third-party
@@ -6901,6 +6910,7 @@ omni.soundestlink.com$image
 ||agonyshark.com^
 ||agreeablearch.com^
 ||agreeabletouch.com^
+||ahaphim.com^
 ||aheadday.com^
 ||aheadgrow.com^
 ||ahousewaits.com^
@@ -6972,6 +6982,7 @@ omni.soundestlink.com$image
 ||aspiringapples.com^
 ||aspiringattempt.com^
 ||aspiringtoy.com^
+||assistingauto.com^
 ||assuredroute.com^
 ||astonishingfood.com^
 ||astralhustle.com^
@@ -7034,6 +7045,8 @@ omni.soundestlink.com$image
 ||basketballbelieve.com^
 ||baskettexture.com^
 ||bastingart.com^
+||bathchannel.com
+||bathchannel.com^
 ||battleburst.com^
 ||battlekite.com^
 ||bawdybalance.com^
@@ -7042,6 +7055,7 @@ omni.soundestlink.com$image
 ||beancontrol.com^
 ||beandelight.com^
 ||beastbook.net^
+||beasthabits.com^
 ||beautifulrope.com^
 ||beautylulu.com^
 ||becomemummy.com^
@@ -7072,6 +7086,7 @@ omni.soundestlink.com$image
 ||bewilderedblade.com^
 ||beyondgoodness.com^
 ||bhcumsc.com^
+||bidfall.com^
 ||bidpapers.com^
 ||bigfishapparel.com^
 ||biggerbling.com^
@@ -7236,6 +7251,10 @@ omni.soundestlink.com$image
 ||captivatingpanorama.com^
 ||captivatingperformance.com^
 ||carbongarden.net^
+||carcheetah.com^
+||carconqueror.com^
+||cardcoyote.com^
+||cardmanor.com^
 ||cardmethod.com^
 ||cardproducer.com^
 ||carefuldolls.com^
@@ -7327,6 +7346,7 @@ omni.soundestlink.com$image
 ||cloudhustles.com^
 ||cloudjumbo.com^
 ||cloudninefresh.com^
+||cloudroute.net^
 ||clovehall.com^
 ||cloverkeys.com^
 ||clumsycar.com^
@@ -7591,6 +7611,7 @@ omni.soundestlink.com$image
 ||dotshellmain.com^
 ||doubtdrawer.com^
 ||dq95d35.com^
+||draftsbox.com^
 ||dragcal.com^
 ||dragonbats.com^
 ||dragonlace.net^
@@ -7904,6 +7925,7 @@ omni.soundestlink.com$image
 ||funoverbored.com^
 ||funoverflow.com^
 ||funtoyplanet.com^
+||funwithamber.com^
 ||furiousvinyl.com^
 ||furryfork.com^
 ||fusedcontent.com^
@@ -7923,6 +7945,7 @@ omni.soundestlink.com$image
 ||geckohost.net^
 ||geekactive.com^
 ||geekbackyard.com^
+||geekexcess.com^
 ||gemlithium.com^
 ||gemorganic.com^
 ||generalprose.com^
@@ -8071,6 +8094,7 @@ omni.soundestlink.com$image
 ||historyfiesta.com^
 ||historytrade.com^
 ||hitboxdesigns.com^
+||hiteast.net^
 ||hocgeese.com^
 ||hockeyfool.com^
 ||hollowafterthought.com^
@@ -8113,6 +8137,7 @@ omni.soundestlink.com$image
 ||hypnoticwound.com^
 ||hystericalcloth.com^
 ||hystericalfinger.com^
+||icebinder.com^
 ||icywinter.com^
 ||ideamornings.com^
 ||idlecollect.com^
@@ -8132,6 +8157,7 @@ omni.soundestlink.com$image
 ||incompetentjoke.com^
 ||inconclusiveaction.com^
 ||indieskills.com^
+||indoorluxury.com^
 ||indscout.com^
 ||infamousstream.com^
 ||infinityhedge.com^
@@ -8241,6 +8267,7 @@ omni.soundestlink.com$image
 ||landwestern.com^
 ||largebrass.com^
 ||largetony.com^
+||lashparlor.com^
 ||lastanonymous.com^
 ||lasttaco.com^
 ||laughcloth.com^
@@ -8259,6 +8286,7 @@ omni.soundestlink.com$image
 ||leapquick.com^
 ||leftliquid.com^
 ||lemonsandjoy.com^
+||lessongoods.com^
 ||lessonsnetwork.com^
 ||letsruminate.com^
 ||libraryfacts.com^
@@ -8278,6 +8306,7 @@ omni.soundestlink.com$image
 ||limitowl.com^
 ||limotrolley.com^
 ||linkmil.com^
+||linkpremiere.com^
 ||linksoutside.com^
 ||linkstable.com^
 ||littlegeese.com^
@@ -8301,6 +8330,7 @@ omni.soundestlink.com$image
 ||longingtrees.com^
 ||longloops.com^
 ||looprecycled.com^
+||loopsknitting.com^
 ||loosecase.com^
 ||looseloaf.com^
 ||looseunits.com^
@@ -8349,9 +8379,11 @@ omni.soundestlink.com$image
 ||maliciousmusic.com^
 ||manamoment.com^
 ||manateemotors.com^
+||mandalafairy.com^
 ||mangamad.com^
 ||manilazoo.com^
 ||mansempire.com^
+||mansionroar.com^
 ||manydiamonds.com^
 ||manyfishes.com^
 ||mapbasin.com^
@@ -8366,6 +8398,7 @@ omni.soundestlink.com$image
 ||marriedmailbox.com^
 ||marriedvalue.com^
 ||marsnextdoor.com^
+||marsnextstop.com^
 ||mascguys.com^
 ||maskdomains.com^
 ||maskedadmin.com^
@@ -8471,15 +8504,18 @@ omni.soundestlink.com$image
 ||mundanenail.com^
 ||mushroomgods.com^
 ||mushywaste.com^
+||musicactivists.com^
 ||musicenforcer.com^
 ||musicflashcard.com^
 ||muteknife.com^
 ||mutemailbox.com^
 ||mutualdocs.com^
 ||mysketchpad.com^
+||myskinguru.com^
 ||mysticalagoon.com^
 ||mythweaver.net^
 ||nablounge.com^
+||nailcal.com^
 ||naillearn.com^
 ||naivestatement.com^
 ||nappyattack.com^
@@ -8501,6 +8537,7 @@ omni.soundestlink.com$image
 ||neighborlywatch.com^
 ||neonsites.com^
 ||nerdworldcon.com^
+||nerdyflair.com^
 ||nervoussummer.com^
 ||nestbuyers.com^
 ||netandbytes.com^
@@ -8606,6 +8643,7 @@ omni.soundestlink.com$image
 ||originblocks.com^
 ||orionember.com^
 ||ourblogthing.com^
+||ourcozycubbyhole.com^
 ||oursustainable.com^
 ||outdoorsoil.com^
 ||outdoorthingy.com^
@@ -8623,6 +8661,7 @@ omni.soundestlink.com$image
 ||owlthegoodies.com^
 ||owltin.com^
 ||oxygenfuse.com^
+||packetgarden.com^
 ||paidjourneys.com^
 ||pailcrime.com^
 ||pailpatch.com^
@@ -8686,6 +8725,7 @@ omni.soundestlink.com$image
 ||piquantpigs.com^
 ||piquantprice.com^
 ||piquantvortex.com^
+||piratekarma.com^
 ||pitmanmusic.com^
 ||pivotfresh.com^
 ||pixeledhub.com^
@@ -8699,6 +8739,7 @@ omni.soundestlink.com$image
 ||planebasin.com^
 ||plantcourse.com^
 ||plantscafe.net^
+||playdynamo.com^
 ||playerhappy.com^
 ||playerscache.com^
 ||playfulriver.com^
@@ -8711,6 +8752,7 @@ omni.soundestlink.com$image
 ||pluckypocket.com^
 ||pluckyzone.com^
 ||pluggedlabs.com^
+||pluginsforyou.com^
 ||pluxpdzouwubj.space^
 ||pocketfaucet.com^
 ||podname.com^
@@ -8763,6 +8805,7 @@ omni.soundestlink.com$image
 ||pricklypollution.com^
 ||prideproms.com^
 ||princessbeak.com^
+||printasylum.com^
 ||pristinecanyon.com^
 ||pristinegale.com^
 ||privyrecords.com^
@@ -8803,6 +8846,7 @@ omni.soundestlink.com$image
 ||puppetcorp.com^
 ||puppiesart.com^
 ||purebloom.net^
+||puritytowers.com^
 ||purposepipe.com^
 ||pursuitwomen.com^
 ||q20jqurls0y7gk8.info^
@@ -9075,6 +9119,7 @@ omni.soundestlink.com$image
 ||sendingpanel.com^
 ||sendingspire.com^
 ||seniordynamic.com^
+||senscal.com^
 ||sentinelp.com^
 ||sentrymagic.com^
 ||separatesort.com^
@@ -9103,6 +9148,7 @@ omni.soundestlink.com$image
 ||shatterloop.com^
 ||sheargovernor.com^
 ||shesubscriptions.com^
+||shinycreated.com^
 ||shinypond.com^
 ||shipsboats.com^
 ||shipsonwheels.com^
@@ -9134,6 +9180,7 @@ omni.soundestlink.com$image
 ||siliconslow.com^
 ||siliconuser.com^
 ||silkyslumber.com^
+||sillyconfusion.com^
 ||sillyscrew.com^
 ||simplenaming.com^
 ||simplesafari.com^
@@ -9252,6 +9299,7 @@ omni.soundestlink.com$image
 ||specialtypin.com^
 ||speciesjewelry.com^
 ||spectacularstamp.com^
+||speedhelper.com^
 ||speedmethod.com^
 ||speedysteaks.com^
 ||spellingthoughts.com^
@@ -9286,6 +9334,7 @@ omni.soundestlink.com$image
 ||springsnails.com^
 ||sproutingbag.com^
 ||sprysummit.com^
+||spudgap.com^
 ||spuriousair.com^
 ||spurioussquirrel.com^
 ||spuriousstranger.com^
@@ -9315,6 +9364,7 @@ omni.soundestlink.com$image
 ||starsmarter.com^
 ||startercost.com^
 ||starwinmedia.com^
+||statcatch.com^
 ||statshunt.com^
 ||statuesqueship.com^
 ||statusinside.com^
@@ -9368,6 +9418,7 @@ omni.soundestlink.com$image
 ||strokesystem.com^
 ||strongercity.com^
 ||studioalkaline.com^
+||studioportray.com^
 ||studycooking.com^
 ||stupendoussleet.com^
 ||stupendoussnow.com^
@@ -9407,6 +9458,7 @@ omni.soundestlink.com$image
 ||supportwaves.com^
 ||surfacesmedia.com^
 ||surfform.com^
+||surfingfor.com^
 ||surftogether.net^
 ||sushivolant.com^
 ||sustaindenim.com^
@@ -9665,6 +9717,7 @@ omni.soundestlink.com$image
 ||verybark.com^
 ||verybinary.com^
 ||verybouncy.com^
+||vesselposition.com^
 ||vibrantcelebration.com^
 ||vibrantgale.com^
 ||vibranthaven.com^
@@ -12041,6 +12094,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||egmontpublishing.dk/tracking/
 ||elpais.com/t.gif
 ||emarketeer.com/tracker/
+||embedo.cc/api/beacon
 ||emrld.cc^$script
 ||emrld.ltd/collect
 ||emrldco.com/collect
@@ -15428,6 +15482,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||t.seesaa.net^
 ||tag.cribnotes.jp^
 ||tag.eisa.mercari.com^
+||tag.flvcdn.net/ltag.js
 ||tag.flvcdn.net/lytag.js
 ||targeting.focas.jp^
 ||tetori-colorme.com/share/js/tracking.js
@@ -16913,6 +16968,8 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||impressions.svc.abillion.com^
 ||improve.tempest.com^
 ||in.brilliant.org^
+||incogni.com/api/web-vitals
+||incogni.com/fpomup/
 ||indeed.com/cmp/_rpc/dwell-log?
 ||indeed.com/cmp/_rpc/flog
 ||indeed.com/cmp/_rpc/logentry
@@ -17414,6 +17471,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||pks-analytics.raenonx.cc^
 ||pl.elements.video^
 ||pl.letsblock.it^
+||pla.uqload.vc^
 ||plausible.bots.gg^
 ||plausible.corsme.com^
 ||plausible.dragonfru.it^
@@ -18647,6 +18705,7 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 ||kickstarter.com/Uy3R669N/init.js
 ||kiehls.com/IZ/PXG8ATFja1/init.js
 ||kiva.org/r3pNVz1F/init.js
+||kron4.com/CvbtpUrj/init.js
 ||ktla.com/CvbtpUrj/init.js
 ||lancome-usa.com/IZ/PXq99AlOxk/init.js
 ||lmtonline.com/413gkwMT/init.js
@@ -18781,7 +18840,7 @@ bolighub.dk##+js(acs, document.getElementsByTagName, gtm.js)
 ||static.chartbeat.com/js/chartbeat.js$redirect=chartbeat.js,script
 ||static.chartbeat.com/js/chartbeat_mab.js$redirect=chartbeat.js,script
 ! Admiral
-birdsandblooms.com,familyhandyman.com,foxbusiness.com,foxnews.com,krem.com,nbcsports.com,oregonlive.com,rd.com,tasteofhome.com,thefashionspot.com,thehealthy.com,vancouversun.com,variety.com##+js(abort-current-inline-script, setTimeout, succeedscene.com)
+birdsandblooms.com,familyhandyman.com,foxbusiness.com,foxnews.com,krem.com,nbcsports.com,oregonlive.com,rd.com,tasteofhome.com,thefashionspot.com,thehealthy.com,vancouversun.com,variety.com,walterfootball.com##+js(abort-current-inline-script, setTimeout, succeedscene.com)
 tweaktown.com##+js(acis, decodeURI, QS02)
 danslescoulisses.com,kiiitv.com,nationalpost.com,news.com.au,sacbee.com##+js(acs, decodeURI, /Array\.isArray.+?\.unshift|\|pubads|blocker/)
 iphoneincanada.ca##+js(acs, document.createElement, __apNoHold)
@@ -56403,6 +56462,7 @@ ekitan.com##+js(set, initHomesTracking, noopFunc)
 ||muragon.com/js/normal/gtag-event.js
 ||mwed.jp/assets/packs/js/measurements/
 ||mxmkitchen.com/in/pcl/track.php
+||nasubi-no-oniwa.com/daitai/measure.js
 ||netkeiba.com/img.dir//ndtracker/
 ||next.rikunabi.com/api/logRecommendRealtimeI2AV2
 ||nhk.or.jp/mpulse/boomerang/

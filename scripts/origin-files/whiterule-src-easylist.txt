@@ -11,7 +11,6 @@
 @@||519.best^$generichide
 @@||520call.me^$generichide
 @@||58b.tv^$generichide
-@@||5qidgde.com^$generichide
 @@||85po.com^$generichide
 @@||aboluowang.com^$generichide
 @@||accounts.google.com^$generichide
@@ -160,14 +159,12 @@
 @@||dashboard.mgid.com^$popup
 @@||daxiaamu.com^$generichide
 @@||deezer.com^$generichide
-@@||demo.ama.pub^$generichide
 @@||destinationamerica.com^$generichide
 @@||digit77.com^$generichide
 @@||discord.com^$generichide
 @@||discoveryplus.com^$generichide
 @@||discretemath.org^$image,stylesheet
 @@||disneyplus.com^$generichide
-@@||dizhi99.com^$generichide
 @@||django-cookie-consent.readthedocs.io^$~third-party
 @@||dlkoo.cc^$generichide
 @@||dlkoo.com^$generichide
@@ -213,7 +210,6 @@
 @@||gboku.com^$generichide
 @@||geekzone.co.nz^$generichide
 @@||gemini.google.com^$generichide
-@@||ggg50.pw^$generichide
 @@||github.com^$generichide
 @@||github.io^$generichide
 @@||gitlab.com^$generichide
@@ -283,7 +279,6 @@
 @@||mi.cn^
 @@||milfzr.com^$generichide
 @@||minigame.qq.com^
-@@||mnighthk.net^$elemhide
 @@||mobinovels.com^$generichide
 @@||moegirl.org.cn^$generichide
 @@||moneysave.info^$generichide
