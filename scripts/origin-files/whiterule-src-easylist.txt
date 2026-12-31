@@ -55,6 +55,7 @@
 @@||adv.asahi.com^$popup
 @@||adv.gg^$popup
 @@||adv.welaika.com^$popup
+@@||advert.kf5.com^
 @@||aetv.com^$generichide
 @@||affyun.com^$generichide
 @@||ahaan.co.uk^$~third-party,xmlhttprequest
@@ -122,7 +123,6 @@
 @@||carbuzz.com^$generichide
 @@||cbs.com^$generichide
 @@||cbsi.map.fastly.net^
-@@||ccllaa.com^$generichide
 @@||cdpn.io^$generichide
 @@||centro.co.il^$generichide
 @@||chajianmi.com^$generichide
